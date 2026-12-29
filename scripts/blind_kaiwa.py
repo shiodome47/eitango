@@ -17,7 +17,7 @@ for m in re.finditer(r"  (?:scene\()?([wan])\('([a-z]+)', (.*?)\)\)?,\n", open('
 
 def blank(word, sentence):
     # 活用した形（-ed・-ing・-s など）もまとめて ＿＿＿ にする
-    stem = word[:-1] if word.endswith('e') else word
+    stem = word[:-1] if word.endswith(('e', 'y')) else word
     return re.sub(r'\b%s\w*' % re.escape(stem), '＿＿＿', sentence, flags=re.I)
 
 out = J + '/all'
