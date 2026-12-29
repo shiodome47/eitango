@@ -4,9 +4,8 @@
 
 ## いまの状態（2026 年 12 月 30 日）
 
-- 単語は 2,966 語。絵があるのは 2,678 語（シート 456 まで全部）
-- シート 457〜480 の ChatGPT に渡す文は、もう渡してある（`eitango-sheets/prompts/sheets-457-480-kaiwa.txt`）
-- シート 481〜504 の文もできている（`eitango-sheets/prompts/sheets-481-504-kaiwa.txt`）
+- 単語は 2,966 語。絵があるのは 2,822 語（シート 480 まで全部）
+- シート 481〜504 の ChatGPT に渡す文は、もう渡してある（`eitango-sheets/prompts/sheets-481-504-kaiwa.txt`）
 - 作り直し待ちの語はない
 - 次に頼まれる文は「505 から」。**これが最後**
 - **単語の範囲は確定した。** 457 からは、語を自由に選ばず、`scripts/KAIWA_TARGETS.md` の A と B（379 語）から取る。457〜480（abolish〜enact）と 481〜504（engender〜prospective）は取った。残りは 91 語（provisional から）。6 の倍数にするため、1 語へらして 15 シートにするか、5 語足して 16 シートにするかを、持ち主に聞く
