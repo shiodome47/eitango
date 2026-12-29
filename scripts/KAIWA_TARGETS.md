@@ -1,12 +1,12 @@
-# これから足す語の一覧（案）
+# これから足す語の一覧（確定）
 
-2026 年 12 月 30 日に作った。持ち主が決めるための案で、まだ確定ではない。
+2026 年 12 月 30 日に作り、同じ日に持ち主が決めた：**A と B を足す（379 語）。C・D・E は足さない。** これで単語の範囲を確定する（全部で約 3,057 語）。
 
 - もとにしたもの：AI が思い出せる英検 1 級〜準 1 級の定番の語、約 1,380 語（公式の単語帳そのものではない）
 - そのうち、今の一覧（2,678 語）に入っていなかった語が 579 語。それを下の 5 つに分けた
 - 品詞は、いちばんよく使う 1 つを書いた（足すときに見直す）
 
-## A. 足すのをすすめる語（238 語）
+## A. 足す語（238 語）
 
 英検 1 級の定番で、今の一覧にない語。今ある語に意味が近くても入れる（試験では、近い語の区別が問われるため）。
 
@@ -16,13 +16,13 @@
 
 ## B. やさしめの語（141 語）
 
-準 1 級くらいの語。1 級の長文にもよく出る。入れるかどうかは持ち主が決める。
+準 1 級くらいの語。1 級の長文にもよく出る。足す。
 
 - 動詞（84）: abolish acclaim accumulate advocate allege allocate articulate assess attain attribute baffle bypass cater coincide collaborate compel compensate comply comprise conceal conceive condemn confront conserve corrupt curb deceive deem defy depict deploy designate despise devastate diagnose diminish disclose discriminate disrupt embody enact enhance expel exploit facilitate harass hasten humiliate illuminate implement infer initiate innovate intrigue liberate lure magnify manifest manipulate mock opt oversee pledge plunge precede presume probe prohibit rally reclaim recur reinforce render resent soothe speculate suppress surpass sustain thrive tolerate torment transcend verify
 - 形容詞（35）: adverse agile ample bizarre competent diverse drastic explicit genuine grim hostile humane immune implicit inherent integral juvenile legitimate liable literal mandatory obedient pathetic peculiar preliminary prominent prone radical reckless robust subjective subsequent subtle vicious vulnerable
 - 名詞（22）: anguish array audit bias bliss breach catastrophe compassion controversy conversion default entity epidemic flaw hazard mandate maneuver outrage sanction surge trait virtue
 
-## C. 試験には出るが、絵の決まりに合わせにくい語（62 語）
+## C. 足さない語：試験には出るが、絵の決まりに合わせにくい（62 語）
 
 事件・あらそい・政治・宗教などの語。今の決まり（明るい日常の場面）のままでは絵にしにくい。入れるなら、子どものごっこ遊びなどの軽い場面にする。
 
