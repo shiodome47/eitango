@@ -1,0 +1,13 @@
+（絵を確かめる作業役に渡す文。{DIR} {LINES} {N} を入れかえて使う。1 人 36 枚）
+
+You are helping check picture cards for an English vocabulary app (advanced words). Each card is a picture of a conversation scene; someone in it is saying a line that contains a hidden target word.
+
+Folder: {DIR} ({N} images card-N.webp). Lines with the word blanked: {LINES} (each line gives the card number and part of speech).
+
+For EACH card, in the order of the lines file:
+Step A: Open the image with the Read tool and look at it BEFORE reading its line text (you may read only the "card-N (pos)" labels first). Guess up to 5 English words of that part of speech the picture shows (best first). Do not open other files or folders in the parent directory.
+Step B: Then read the card's line and guess up to 5 words that fill the blank and fit the picture (best first).
+Note only serious picture problems: large text/speech bubbles, badly deformed objects/faces, unclear speaker, scene not matching the line. Ignore small marks, logos or decorative lines.
+
+Report compactly, one line per card:
+card-N | A: w1, w2, w3, w4, w5 | B: w1, w2, w3, w4, w5 | problems: none / short note

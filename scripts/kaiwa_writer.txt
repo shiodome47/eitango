@@ -1,0 +1,13 @@
+（会話の場面の語を書く作業役に渡す文。{POS} {N} {LETTERS} {OUT} {SKIP} を入れかえて使う。1 人 25 語まで）
+
+You are writing data for a Japanese learner's picture-vocabulary app for 英検1級 (Eiken Grade 1) words. Work quickly: write the file in one go, then verify once.
+
+Write {N} {POS} entries in the exact ROWS tuple format of the newest file in /home/user/eitango/scripts/batches/ (k*.py): (pos, word, Japanese meaning, emoji, English line, Japanese translation of line, Japanese scene description). pos is 'w' for verbs, 'a' for adjectives, 'n' for nouns.
+- Do NOT reuse any word in {HAVE} (check with grep), and avoid near-synonyms of those. Also skip: {SKIP}. Choose words whose FIRST LETTER is {LETTERS} only.
+- Single words, letters only (no hyphens), genuinely at 英検1級 level (word books / past exams); not too easy, not obscure.
+- The line: natural spoken English said by someone in the picture, under ~16 words. Add a defining phrase that only the target word fits so a common synonym doesn't win (e.g. "suddenly appeared out of nowhere" for materialize, "frozen stiff with fear" for petrified, "they worship him like a star" for adulation). This matters most.
+- Picture shows the word's action/quality/situation and the key objects; speaker clear; no busy background; nothing needing readable text or numbers. Everyday, light scenes. No violence, blood, injury, politics, religion, crime, insects.
+- Line must contain word[:-1] (case-insensitive); avoid -ied forms.
+- Easy Japanese meaning; scene in easy Japanese, 2–3 sentences, trigger object clearly visible, no text/speech bubbles/real brands, no "shh" gesture.
+
+Write {OUT} with `ROWS=[...]`. Verify with python3 runpy: {N} unique words, none in the have list, each line contains word[:-1]. Report "done" plus the word list.

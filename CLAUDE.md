@@ -16,7 +16,7 @@
 - 抽象的な語（alleviate・skeptical など）は、**その語が出てくる会話の場面**を絵にする。例文は、絵の中の人のせりふにする。確かめ方も変える: 絵と、その語をぬいたせりふを別の作業役に見せて、ぬいた語を 5 つまで挙げさせる（絵だけでは当てられない語なので）
 - 絵に、文字・ロゴ・実在の人物や団体に見えるものを入れない（ただし、小さな文字・小さなロゴ・服やくつの飾りの線は、残っていても作り直さない。ChatGPT の作業を早くするため）
 - 取りこんだ絵は、確かめが終わってから main に入れる（main に入れると、すぐ公開される）。確かめの間は、作業用のブランチを作らず、作業場所（scratchpad）の別の写しで取りこむ（この環境では、GitHub のブランチを消せないため）
-- 単語をまとめて足すときは `scripts/add_words.py`（データは `scripts/batches/` に残す）。絵だけで確かめる準備は `scripts/blind_prep.py`、会話の場面の語は `scripts/blind_kaiwa.py`（せりふから語をぬく）。会話の場面の語をまとめて足すときは `scripts/add_kaiwa.py`（ChatGPT に渡す文の頭は `scripts/kaiwa_head.txt`）
+- 単語をまとめて足すときは `scripts/add_words.py`（データは `scripts/batches/` に残す）。絵だけで確かめる準備は `scripts/blind_prep.py`、会話の場面の語は `scripts/blind_kaiwa.py`（せりふから語をぬく）。会話の場面の語をまとめて足すときは `scripts/add_kaiwa.py`（ChatGPT に渡す文の頭は `scripts/kaiwa_head.txt`）。会話の場面の語の作業の流れと、いまの状態は `scripts/KAIWA_HANDOFF.md`（新しいスレッドでは、まずこれを読む）
 
 ## 確かめる
 
